@@ -1,0 +1,2 @@
+{:paths ["elin"]
+ :deps {com.github.liquidz/vim-elin {:local/root "../vim-elin"}}}

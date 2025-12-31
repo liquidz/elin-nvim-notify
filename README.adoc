@@ -1,0 +1,11 @@
+= elin-nvim-notify
+
+https://github.com/liquidz/elin[liquidz/elin] plugin for nvim-notify
+
+== Installation
+
+.vim-plug
+[source,vim]
+----
+Plug 'liquidz/elin-nvim-notify'
+----

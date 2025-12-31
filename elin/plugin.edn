@@ -1,0 +1,4 @@
+{:name "elin plugin for nvim-notify"
+ :export {:interceptor {:includes [elin-nvim-notify.interceptor/progress]
+                        :excludes [elin.interceptor.nrepl/progress]}}}
+
